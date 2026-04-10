@@ -1,0 +1,10 @@
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\bin\Debug\Simple Calculator.exe.config
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\bin\Debug\Simple Calculator.exe
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\bin\Debug\Simple Calculator.pdb
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple Calculator.csprojAssemblyReference.cache
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple_Calculator.Form1.resources
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple_Calculator.Properties.Resources.resources
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple Calculator.csproj.GenerateResource.cache
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple Calculator.csproj.CoreCompileInputs.cache
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple Calculator.exe
+C:\Users\User\Source\Repos\Simple Calculator\Simple Calculator\obj\Debug\Simple Calculator.pdb
